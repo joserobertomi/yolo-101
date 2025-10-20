@@ -5,5 +5,11 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
+    "mkdocs>=1.6.1",
+    "mkdocs-material>=9.6.22",
+    "notebook>=7.4.7",
+    "numpy>=2.2.6",
+    "opencv-python>=4.11.0.86",
+    "pandas>=2.3.3",
     "ultralytics>=8.3.217",
 ]
